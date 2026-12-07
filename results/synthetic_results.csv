@@ -1,0 +1,12 @@
+image,steps,raw_CER,pre_CER,select_CER,raw_WER,pre_WER,select_WER,select_source
+01_clean_document,rescale x1.68 -> Otsu binarise -> speck removal,0.0,0.0,0.0,0.0,0.0,0.0,raw
+02_serif_font,rescale x1.78 -> Otsu binarise -> speck removal,0.0,0.0,0.0,0.0,0.0,0.0,preprocessed
+03_gaussian_noise,rescale x1.68 -> denoise (h=25) -> Otsu binarise -> speck removal,0.043668122270742356,0.0,0.0,0.15625,0.0,0.0,preprocessed
+04_salt_pepper,rescale x1.60 -> denoise (h=25) -> Otsu binarise -> speck removal,0.10043668122270742,0.0,0.0,0.53125,0.0,0.0,preprocessed
+05_heavy_blur,rescale x1.00 -> CLAHE -> sharpen -> Otsu binarise -> speck removal,0.11790393013100436,0.12663755458515283,0.11790393013100436,0.5,0.5625,0.5,raw
+06_skewed_7deg,rescale x1.60 -> Otsu binarise -> speck removal -> deskew -7.0 deg,0.017467248908296942,0.0,0.0,0.09375,0.0,0.0,preprocessed
+07_uneven_shadow,rescale x1.68 -> shadow removal -> Otsu binarise -> speck removal,0.4366812227074236,0.0,0.0,0.625,0.0,0.0,preprocessed
+08_low_contrast_noisy,rescale x1.60 -> denoise (h=10) -> CLAHE -> sharpen -> Otsu binarise -> speck removal,1.0,0.0,0.0,1.0,0.0,0.0,preprocessed
+09_low_resolution,rescale x4.00 -> denoise (h=25) -> sharpen -> Otsu binarise -> speck removal,0.5764192139737991,0.03056768558951965,0.03056768558951965,0.84375,0.15625,0.15625,preprocessed
+10_receipt,rescale x1.60 -> denoise (h=10) -> CLAHE -> Otsu binarise -> speck removal -> deskew +2.9 deg,0.0,0.005263157894736842,0.0,0.0,0.03225806451612903,0.0,raw
+11_scene_sign,HSV sign segmentation -> invert,0.0,0.0,0.0,0.0,0.0,0.0,raw

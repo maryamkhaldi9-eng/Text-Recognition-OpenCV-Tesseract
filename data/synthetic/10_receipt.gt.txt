@@ -1,0 +1,10 @@
+CITY MART SUPERSTORE
+Invoice No: INV-20481
+Date: 27/11/2026  Time: 16:42
+Milk 1L            2 x 280.00
+Bread                  150.00
+Eggs (12)              420.00
+Subtotal              1130.00
+GST 18%                203.40
+TOTAL                 1333.40
+Thank you for shopping!

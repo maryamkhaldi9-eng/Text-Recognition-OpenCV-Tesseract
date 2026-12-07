@@ -1,0 +1,25 @@
+sweep,level,raw_CER,pre_CER
+Gaussian noise sigma,0.0,0.0,0.0
+Gaussian noise sigma,15.0,0.0,0.0
+Gaussian noise sigma,30.0,0.0,0.0
+Gaussian noise sigma,45.0,0.008733624454148471,0.0
+Gaussian noise sigma,60.0,1.0,0.0
+Gaussian noise sigma,75.0,1.0,0.0
+Blur sigma (px),0.0,0.0,0.0
+Blur sigma (px),1.0,0.0,0.0
+Blur sigma (px),2.0,0.0,0.0
+Blur sigma (px),3.0,0.0,0.0
+Blur sigma (px),4.0,0.09606986899563319,0.10043668122270742
+Blur sigma (px),5.0,0.537117903930131,0.4847161572052402
+Rotation (deg),0.0,0.0,0.0
+Rotation (deg),3.0,0.0,0.0
+Rotation (deg),6.0,0.5720524017467249,0.0
+Rotation (deg),9.0,1.0,0.0
+Rotation (deg),12.0,1.0,0.0
+Rotation (deg),15.0,1.0,0.0
+Scale factor,1.0,0.0,0.0
+Scale factor,0.6,0.0,0.0
+Scale factor,0.4,0.004366812227074236,0.0
+Scale factor,0.3,0.013100436681222707,0.0
+Scale factor,0.22,0.5764192139737991,0.03056768558951965
+Scale factor,0.18,1.0,0.13973799126637554

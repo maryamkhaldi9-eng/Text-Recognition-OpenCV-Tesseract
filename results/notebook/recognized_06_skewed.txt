@@ -1,0 +1,6 @@
+Optical Character Recognition converts images
+
+of typed or printed text into machine-encoded
+text. OpenCV prepares the image and Tesseract
+recognises the characters using an LSTM network.
+Accuracy depends heavily on image quality.
