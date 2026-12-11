@@ -72,6 +72,13 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
+**Evaluation Dataset (100 receipts)**
+
+The SROIE dataset subset used in our evaluation is available for download here:
+
+[Download SROIE_100_receipts.zip](https://github.com/maryamkhaldi9-eng/Text-Recognition-OpenCV-Tesseract/releases)
+
+Extract the dataset into `data/sroie/` before running the evaluation.
 
 **3. Download the real dataset** (SROIE, 626 receipts, ~345 MB, needs `git`):
 ```bash
